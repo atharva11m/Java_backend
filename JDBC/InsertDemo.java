@@ -22,7 +22,7 @@ public class InsertDemo {
             System.out.println("Success");
         }
         else {
-            System.out.println("Failed");
+            System.out.println("FaileD");
         }
     }
 }
